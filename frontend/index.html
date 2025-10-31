@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>हमारी आवाज़, हमारे अधिकार</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" 
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" 
+      crossorigin="anonymous" 
+      referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-images">
+            <img src="images/national-emblem.jpg" alt="National Emblem" class="emblem">
+            <div class="header-titles">
+                <h1 data-i18n-key="title">हमारी आवाज़, हमारे अधिकार</h1>
+                <h2 data-i18n-key="subtitle">मनरेगा प्रदर्शन डैशबोर्ड</h2>
+            </div>
+            <img src="images/viksit-bharath.jpg" alt="Viksit Bharat" class="viksit-bharat">
+        </div>
+        <div class="lang-switcher">
+            <button id="lang-en">English</button>
+            <button id="lang-hi" class="active">हिंदी</button>
+        </div>
+    </header>
+    <main>
+        <section id="district-selection">
+            <label for="state-select" data-i18n-key="selectState">राज्य चुनें:</label>
+            <select id="state-select"></select>
+            <label for="district-select" data-i18n-key="selectDistrict">जिला चुनें:</label>
+            <select id="district-select"></select>
+            <button id="view-data-btn" data-i18n-key="viewData">डेटा देखें</button>
+            <button id="detect-location-btn" data-i18n-key="detectLocation">📍 मेरा स्थान पहचानें</button>
+        </section>
+        <section id="data-display">
+            </section>
+        
+        <div id="map-container" style="display: none;">
+            <div id="state-map"></div> <div id="map-legend">
+                <h4 data-i18n-key="performanceLegend">प्रदर्शन सूचक</h4>
+                <div><span class="legend-color" style="background: #2ecc71;"></span> <span data-i18n-key="good">अच्छा</span></div>
+                <div><span class="legend-color" style="background: #f39c12;"></span> <span data-i18n-key="average">औसत</span></div>
+                <div><span class="legend-color" style="background: #e74c3c;"></span> <span data-i18n-key="needsImprovement">सुधार की आवश्यकता</span></div>
+            </div>
+        </div>
+        
+        <div id="up-gallery" style="display: none;">
+            <h3 data-i18n-key="upGalleryTitle">उत्तर प्रदेश गैलरी</h3>
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="images/up1.jpg" alt="Uttar Pradesh Heritage">
+                    <div class="image-caption" data-i18n-key="heritage">विरासत</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/up2.jpg" alt="Uttar Pradesh Culture">
+                    <div class="image-caption" data-i18n-key="culture">संस्कृति</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/up3.jpg" alt="Uttar Pradesh Tourism">
+                    <div class="image-caption" data-i18n-key="tourism">पर्यटन</div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
